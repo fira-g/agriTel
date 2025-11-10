@@ -1,0 +1,56 @@
+{
+  "document": {
+    "id": "0",
+    "name": "AgriTel UI",
+    "children": [
+      {
+        "id": "1",
+        "name": "Onboarding 1",
+        "type": "FRAME",
+        "absoluteBoundingBox": { "x": 0, "y": 0, "width": 390, "height": 844 },
+        "fills": [
+          { "type": "SOLID", "color": { "r": 0.91, "g": 0.96, "b": 0.91 } }
+        ]
+      },
+      {
+        "id": "2",
+        "name": "Onboarding 2",
+        "type": "FRAME",
+        "absoluteBoundingBox": { "x": 0, "y": 0, "width": 390, "height": 844 },
+        "fills": [
+          { "type": "SOLID", "color": { "r": 0.91, "g": 0.96, "b": 0.91 } }
+        ]
+      },
+      {
+        "id": "3",
+        "name": "Onboarding 3",
+        "type": "FRAME",
+        "absoluteBoundingBox": { "x": 0, "y": 0, "width": 390, "height": 844 },
+        "fills": [
+          { "type": "SOLID", "color": { "r": 0.91, "g": 0.96, "b": 0.91 } }
+        ]
+      },
+      {
+        "id": "4",
+        "name": "Login Signup",
+        "type": "FRAME",
+        "absoluteBoundingBox": { "x": 0, "y": 0, "width": 390, "height": 844 },
+        "fills": [{ "type": "SOLID", "color": { "r": 1, "g": 1, "b": 1 } }]
+      },
+      {
+        "id": "5",
+        "name": "Farmer Home",
+        "type": "FRAME",
+        "absoluteBoundingBox": { "x": 0, "y": 0, "width": 390, "height": 844 },
+        "fills": [{ "type": "SOLID", "color": { "r": 1, "g": 1, "b": 1 } }]
+      },
+      {
+        "id": "6",
+        "name": "Hotel Home",
+        "type": "FRAME",
+        "absoluteBoundingBox": { "x": 0, "y": 0, "width": 390, "height": 844 },
+        "fills": [{ "type": "SOLID", "color": { "r": 1, "g": 1, "b": 1 } }]
+      }
+    ]
+  }
+}
